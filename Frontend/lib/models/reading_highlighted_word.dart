@@ -1,27 +1,29 @@
 class ReadingHighlightedWord {
   final String word;
-  final String definition;
   final int page;
+  final String? definition; // opcional: algunos endpoints no lo envían
 
   ReadingHighlightedWord({
     required this.word,
-    required this.definition,
     required this.page,
+    this.definition,
   });
 
   factory ReadingHighlightedWord.fromJson(Map<String, dynamic> json) {
     return ReadingHighlightedWord(
-      word: json['word'] as String,
-      definition: json['definition'] as String,
-      page: json['page'] as int,
+      word: (json['word'] ?? '').toString(),
+      page: (json['page'] is int)
+          ? json['page'] as int
+          : int.tryParse('${json['page']}') ?? 1,
+      definition: json['definition']?.toString(),
     );
   }
 
   Map<String, dynamic> toJson() {
     return {
       'word': word,
-      'definition': definition,
       'page': page,
+      if (definition != null) 'definition': definition,
     };
   }
 }
