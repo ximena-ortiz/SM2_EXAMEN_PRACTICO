@@ -147,7 +147,7 @@ class HighlightedText extends StatelessWidget {
             ),
             const SizedBox(height: 8),
             Text(
-              word.definition,
+              word.definition ?? '',
               style: const TextStyle(
                 fontSize: 16,
                 height: 1.5,

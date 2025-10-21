@@ -51,9 +51,11 @@ Para lograr este propósito, el sistema integra metodologías pedagógicas con t
 
 **Funcionalidad implementada:**
 - Se implementó una vista de lectura donde las palabras clave aparecen resaltadas dinámicamente.  
+![alt text](image-6.png)
 - Al tocar una palabra, se muestra su traducción en un cuadro emergente o tooltip.  
+![alt text](image-7.png)
 - La funcionalidad es totalmente interactiva y mantiene compatibilidad en dispositivos móviles.  
-- Permite mejorar la comprensión lectora sin interrumpir el flujo de lectura.  
+![alt text](image-8.png)
 
 
 
